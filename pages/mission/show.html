@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EnglishLab - Materials</title>
+    <link rel="stylesheet" href="../../assets/css/style.css" />
+  </head>
+
+  <body>
+    <div class="page-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <h1 class="logo">ENGLISHLAB</h1>
+
+        <nav class="menu">
+          <a href="index.html" class="menu-item">
+            <h3>Material</h3>
+            <p>20 min</p>
+          </a>
+          <a href="../exam/index.html" class="menu-item">
+            <h3>Exam</h3>
+            <p>10 min</p>
+          </a>
+          <a href="../mission/index.html" class="menu-item active">
+            <h3>Mission</h3>
+            <p>15 min</p>
+          </a>
+          <a href="../about.html" class="menu-item">
+            <h3>About English</h3>
+            <p>5 min</p>
+          </a>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <div class="header">
+          <a href="index.html" class="back-link">← KEMBALI</a>
+        </div>
+
+        <div class="progress-container">
+          <div class="progress-fill" id="progress"></div>
+        </div>
+
+        <div id="quiz-section">
+          <div class="question" id="question"></div>
+          <div class="options" id="options"></div>
+        </div>
+
+        <div class="final-screen" id="final-screen">
+          <div class="final-content">
+            <img src="../../assets/img/mission-completed.png" width="200" />
+            <div>
+              <h2 class="text-logo">Mission Completed!</h2>
+              <p id="score"></p>
+            </div>
+          </div>
+          <button class="restart-btn" id="restart">Try Again</button>
+        </div>
+
+        <div class="result-bar" id="result">
+          <div class="check-icon" id="correctAnswer">✓</div>
+          <div class="check-icon" id="wrongAnswer">X</div>
+          <span id="resultText"></span>
+        </div>
+      </main>
+    </div>
+    <script src="../../assets/js/mission/mission-1.js"></script>
+  </body>
+</html>

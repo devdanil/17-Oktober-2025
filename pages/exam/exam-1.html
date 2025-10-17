@@ -1,50 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EnglishLab - Materials</title>
+    <link rel="stylesheet" href="../../assets/css/style.css" />
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EnglishLab - Materials</title>
-  <link rel="stylesheet" href="../../assets/css/style.css" />
-</head>
+  <body>
+    <div class="page-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <h1 class="logo">ENGLISHLAB</h1>
 
-<body>
-  <div class="page-container">
-    <!-- Sidebar -->
-    <aside class="sidebar">
-      <h1 class="logo">ENGLISHLAB</h1>
+        <nav class="menu">
+          <a href="../material/index.html" class="menu-item">
+            <h3>Material</h3>
+            <p>20 min</p>
+          </a>
+          <a href="index.html" class="menu-item active">
+            <h3>Exam</h3>
+            <p>10 min</p>
+          </a>
+          <a href="../mission/index.html" class="menu-item">
+            <h3>Mission</h3>
+            <p>15 min</p>
+          </a>
+          <a href="../about.html" class="menu-item">
+            <h3>About English</h3>
+            <p>5 min</p>
+          </a>
+        </nav>
+      </aside>
 
-      <nav class="menu">
-        <a href="../material/index.html" class="menu-item ">
-          <h3>Material</h3>
-          <p>20 min</p>
-        </a>
-        <a href="index.html" class="menu-item active">
-          <h3>Exam</h3>
-          <p>10 min</p>
-        </a>
-        <a href="../mission/index.html" class="menu-item">
-          <h3>Mission</h3>
-          <p>15 min</p>
-        </a>
-        <a href="../about.html" class="menu-item">
-          <h3>About English</h3>
-          <p>5 min</p>
-        </a>
-      </nav>
-    </aside>
+      <!-- Main Content -->
+      <main class="main-content">
+        <div class="header">
+          <a href="index.html" class="back-link">← KEMBALI</a>
+        </div>
 
-    <!-- Main Content -->
-    <main class="main-content">
-      <div class="header">
-        <a href="index.html" class="back-link">← KEMBALI</a>
-      </div>
-
-      <div class="materials-grid">
-        <h2>Exam 1</h2>
-      </div>
-    </main>
-  </div>
-</body>
-
+        <form method="post" id="grammarForm" class="mb-5">
+          <h2>Exam 1</h2>
+          <ol>
+            <li>
+              Sophie and I (know) <input type="text" id="q1" required /> each
+              other since we were at school together.
+            </li>
+            <li>
+              I (play) <input type="text" id="q2" required /> tennis since I was
+              eight years old.
+            </li>
+            <li>
+              Alain (be) <input type="text" id="q3" required /> in hospital
+              three times this year.
+            </li>
+            <li>
+              I (want) <input type="text" id="q4" required /> to be an actor for
+              as long as I can remember.
+            </li>
+            <li>
+              My uncle (smoke) <input type="text" id="q5" required /> 40
+              cigarettes a day for 40 years – and he's a doctor!
+            </li>
+            <li>
+              You (have) <input type="text" id="q6" required /> that suit for
+              more than ten years!
+            </li>
+            <li>
+              Since he finished university, my brother (work)
+              <input type="text" id="q7" required /> in five different
+              countries.
+            </li>
+            <li>
+              Zerrin (watch) <input type="text" id="q8" required /> that TV
+              programme every week since it started.
+            </li>
+            <li>
+              I (never like) <input type="text" id="q9" required /> bananas. I
+              think they're horrible!
+            </li>
+            <li>
+              What's the most interesting city you (ever visit)
+              <input type="text" id="q10" required /> ?
+            </li>
+          </ol>
+          <div class="button-group">
+            <button
+              type="submit"
+              class="btn "
+              onclick="checkAnswersExam1"
+            >
+              FINISH
+            </button>
+            <button type="reset" class="btn " id="retryBtn">TRY AGAIN</button>
+          </div>
+        </form>
+        <div id="resultMessage" class="result"></div>
+      </main>
+    </div>
+    <script src="../../assets/js/exam/exam-1.js"></script>
+  </body>
 </html>
